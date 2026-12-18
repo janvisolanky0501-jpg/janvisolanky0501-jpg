@@ -43,7 +43,7 @@ An independent academic equity research project covering financial performance, 
 
 ### 📫 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/janvi-solanki-45a505242)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/janvi-solanki-45a505242)
 
 ---
 
